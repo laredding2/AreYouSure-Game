@@ -66,6 +66,7 @@ while true; do
         echo "Alright, goodbye."
         read -n1 -s -r -p "Press any key to close..."
         echo
+        sleep 3s
         exit 0
       else
         i=$(( i + 1 ))
@@ -75,6 +76,7 @@ while true; do
       echo "Alright, goodbye."
       read -n1 -s -r -p "Press any key to close..."
       echo
+      sleep 3s
       exit 0
       ;;
     * )
